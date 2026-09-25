@@ -1,79 +1,101 @@
+**English** · [Português (Brasil)](README.pt-BR.md)
+
 # Wordpress-Functions
 
-Coleção de funções PHP para colar no `functions.php` de um tema WordPress
-(ou em um plugin de funções, se preferir não editar o tema direto).
-Cobre otimização de performance, SEO técnico, segurança de login e
-otimização de imagem — sem depender de plugin extra para cada coisa.
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-## Arquivos
+A collection of PHP functions to paste into a WordPress theme's
+`functions.php` (or into a functionality plugin, if you would rather
+not edit the theme directly). It covers performance, technical SEO,
+login security and image optimization, without an extra plugin for
+each task.
 
-- **`functions.php`** — conjunto de funções avulsas (remover XML-RPC,
-  desativar emoji, remover Heartbeat, limpar `<head>`, gerar slug
-  amigável, contar palavras do post, entre outras). Cada bloco tem um
-  comentário explicando o que faz; copie só os blocos que fizerem
-  sentido para o seu projeto, não é obrigatório colar o arquivo
-  inteiro. A função `word_count()` usa `strip_tags()` antes de contar,
-  para uma tag HTML do conteúdo não ser contada como se fosse palavra.
-- **`recaptcha-v3-wp-login.php`** — adiciona reCAPTCHA v3 na tela de
-  login do WordPress sem usar plugin.
-- **`image-optimization.php`** — gera automaticamente uma versão WEBP de
-  toda imagem enviada para a biblioteca de mídia (créditos a Rafael
-  Oliveira pela lógica original).
+## Contents
 
-## Como usar
+- [Files](#files)
+- [Usage](#usage)
+- [FAQ](#faq)
+- [Limitations](#limitations)
+- [Contributing](#contributing)
+- [Author](#author)
+- [License](#license)
 
-1. Copie o conteúdo do arquivo desejado.
-2. Cole no `functions.php` do seu tema (ou tema filho) — nunca no tema
-   pai de um tema de terceiros, para a alteração sobreviver a
-   atualizações.
-3. No caso do `recaptcha-v3-wp-login.php`, defina as duas constantes no
-   `wp-config.php` **antes** de colar a função (veja a seção abaixo).
-4. Teste em ambiente de homologação antes de subir para produção —
-   algumas funções (remover jQuery, remover Heartbeat) podem quebrar
-   plugins que dependem delas.
+## Files
 
-### Configurando o reCAPTCHA v3
+- **`functions.php`**: a set of standalone functions (disable XML-RPC,
+  disable emoji, remove Heartbeat, clean up `<head>`, build a clean
+  slug, count the words in a post, among others). Each block has a
+  comment explaining what it does. Copy only the blocks that make sense
+  for your project; you do not have to paste the whole file. The
+  `word_count()` function runs `strip_tags()` before counting, so an
+  HTML tag in the content is not counted as a word.
+- **`recaptcha-v3-wp-login.php`**: adds reCAPTCHA v3 to the WordPress
+  login screen without a plugin.
+- **`image-optimization.php`**: automatically creates a WEBP version of
+  every JPG and PNG image uploaded to the media library (credit to
+  Rafael Oliveira for the original logic). It also allows SVG and WEBP
+  uploads and defines `ALLOW_UNFILTERED_UPLOADS`, so review that part
+  before using it.
 
-O arquivo não traz chave nenhuma escrita nele — isso é proposital, para
-não vazar credencial se o tema for versionado em repositório público.
-Adicione ao `wp-config.php`, antes da linha `/* That's all, stop editing! */`:
+## Usage
+
+1. Copy the contents of the file you want.
+2. Paste it into your theme's (or child theme's) `functions.php`.
+   Never paste it into the parent of a third-party theme, so the change
+   survives updates.
+3. For `recaptcha-v3-wp-login.php`, define the two constants in
+   `wp-config.php` **before** pasting the function (see the section
+   below).
+4. Test on a staging site before going to production. Some functions
+   (removing jQuery, removing Heartbeat) can break plugins that depend
+   on them.
+
+### Setting up reCAPTCHA v3
+
+The file does not contain any key. This is on purpose, so no
+credential leaks if the theme is kept in a public repository. Add this
+to `wp-config.php`, before the `/* That's all, stop editing! */` line:
 
 ```php
 define('RECAPTCHA_SITE_KEY', 'sua-site-key-aqui');
 define('RECAPTCHA_SECRET_KEY', 'sua-secret-key-aqui');
 ```
 
-As chaves são geradas em
+Keys are created at
 [google.com/recaptcha/admin](https://www.google.com/recaptcha/admin),
-escolhendo reCAPTCHA v3.
+choosing reCAPTCHA v3.
 
-## Perguntas frequentes
+The login error messages in this file are in Brazilian Portuguese.
 
-**Preciso colar o `functions.php` inteiro?**
-Não. É uma coleção de funções independentes; use só os blocos que
-fizerem sentido para o seu site.
+## FAQ
 
-**Funciona em qualquer tema?**
-As funções usam hooks padrão do WordPress (`add_action`, `add_filter`),
-então funcionam em qualquer tema bem estruturado. Algumas (remoção de
-CSS/JS específico do Jetpack, por exemplo) só têm efeito se o plugin
-correspondente estiver instalado.
+**Do I have to paste the whole `functions.php`?**
+No. It is a collection of independent functions; use only the blocks
+that make sense for your site.
 
-**É seguro remover jQuery/Heartbeat/emoji do WordPress?**
-Na maioria dos sites sim, mas teste antes: alguns plugins de terceiros
-dependem do jQuery global ou do Heartbeat API para funcionar
-corretamente.
+**Does it work with any theme?**
+The functions use standard WordPress hooks (`add_action`,
+`add_filter`), so they work with any well-built theme. Some of them
+(removing Jetpack-specific CSS and JS, for example) only have an effect
+if the matching plugin is installed.
 
-## Limitações
+**Is it safe to remove jQuery, Heartbeat and emoji from WordPress?**
+On most sites yes, but test first: some third-party plugins depend on
+the global jQuery or on the Heartbeat API to work correctly.
 
-Funções fornecidas como estão, para adaptar ao seu projeto — não é um
-plugin com painel de configuração nem atualização automática.
+## Limitations
 
-## Autor
+Functions provided as is, to adapt to your project. This is not a
+plugin with a settings screen or automatic updates.
 
-[Lucas Ferraz](https://lucasferraz.com) — especialista em SEO, criação de
-sites e SEO para IA, fundador da [Lucas Ferraz SEO](https://lucasferrazseo.com).
+## Contributing
 
-## Licença
+Bug reports and suggestions are welcome through [GitHub Issues](https://github.com/LucasFerrazSEO/Wordpress-Functions/issues).
 
-MIT — ver [LICENSE](LICENSE).
+## Author
+
+[Lucas Ferraz](https://lucasferraz.com) is an SEO, website development and Generative Engine Optimization specialist and the founder of [Lucas Ferraz SEO](https://lucasferrazseo.com).
+
+## License
+
+MIT. See [LICENSE](LICENSE).
