@@ -1,9 +1,13 @@
 <?php
-// Recupera as chaves do reCAPTCHA de forma segura
+// Recupera as chaves do reCAPTCHA de forma segura.
+// Defina as constantes abaixo no wp-config.php (nunca deixe a chave
+// escrita direto neste arquivo, ainda mais se o tema for versionado):
+//   define('RECAPTCHA_SITE_KEY', 'sua-site-key-aqui');
+//   define('RECAPTCHA_SECRET_KEY', 'sua-secret-key-aqui');
 function get_recaptcha_keys() {
     return [
-        'site_key' => sanitize_text_field(YOUR SITE KEY),
-        'secret_key' => sanitize_text_field(YOUR SECRET KEY HERE)
+        'site_key' => defined('RECAPTCHA_SITE_KEY') ? sanitize_text_field(RECAPTCHA_SITE_KEY) : '',
+        'secret_key' => defined('RECAPTCHA_SECRET_KEY') ? sanitize_text_field(RECAPTCHA_SECRET_KEY) : '',
     ];
 }
 
