@@ -1,6 +1,6 @@
 **English** · [Português (Brasil)](README.pt-BR.md)
 
-# Wordpress-Functions
+# wordpress-functions
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
@@ -90,7 +90,7 @@ plugin with a settings screen or automatic updates.
 
 ## Contributing
 
-Bug reports and suggestions are welcome through [GitHub Issues](https://github.com/LucasFerrazSEO/Wordpress-Functions/issues).
+Bug reports and suggestions are welcome through [GitHub Issues](https://github.com/LucasFerrazSEO/wordpress-functions/issues).
 
 ## Author
 
