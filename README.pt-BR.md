@@ -1,6 +1,6 @@
 [English](README.md) · **Português (Brasil)**
 
-# Wordpress-Functions
+# wordpress-functions
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
@@ -88,7 +88,7 @@ plugin com painel de configuração nem atualização automática.
 
 ## Como contribuir
 
-Relatos de erro e sugestões são bem-vindos pelas [Issues do GitHub](https://github.com/LucasFerrazSEO/Wordpress-Functions/issues).
+Relatos de erro e sugestões são bem-vindos pelas [Issues do GitHub](https://github.com/LucasFerrazSEO/wordpress-functions/issues).
 
 ## Autor
 
