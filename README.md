@@ -1,4 +1,4 @@
-**English** · [Português (Brasil)](README.pt-BR.md)
+**English** · [Português (Brasil)](README.pt-BR.md) · [Español](README.es.md)
 
 # wordpress-functions
 
@@ -16,6 +16,8 @@ each task.
 - [Usage](#usage)
 - [FAQ](#faq)
 - [Limitations](#limitations)
+- [Learn more](#learn-more)
+- [Related repositories](#related-repositories)
 - [Contributing](#contributing)
 - [Author](#author)
 - [License](#license)
@@ -87,6 +89,23 @@ the global jQuery or on the Heartbeat API to work correctly.
 
 Functions provided as is, to adapt to your project. This is not a
 plugin with a settings screen or automatic updates.
+
+## Learn more
+
+These pages explain the subject in more depth. They are written in Brazilian Portuguese.
+
+- [Plugin de SEO no WordPress basta para aparecer?](https://lucasferrazseo.com/blog/sites-para-empresas/seo-wordpress/) (article on the Lucas Ferraz SEO blog): what an SEO plugin fills in on WordPress and what it does not decide.
+- [Como medir a velocidade do site e decidir se vale corrigir](https://lucasferrazseo.com/blog/sites-para-empresas/velocidade-do-site/) (article on the Lucas Ferraz SEO blog): how to measure site speed with real Google data and the LCP, INP and CLS thresholds.
+
+## Related repositories
+
+Other open source repositories by the same author:
+
+- [wordpress-security-tips](https://github.com/LucasFerrazSEO/wordpress-security-tips): Code snippets to harden a WordPress site: .htaccess rules, functions.php and Cloudflare WAF rules, no plugin.
+- [facilitated-routines-wordpress-plugin](https://github.com/LucasFerrazSEO/facilitated-routines-wordpress-plugin): WordPress plugin that automates repetitive tasks.
+- [privacy-policy-disclaimer-without-wordpress-plugin](https://github.com/LucasFerrazSEO/privacy-policy-disclaimer-without-wordpress-plugin): Privacy and cookie notice for WordPress without a plugin.
+- [structured-data-json-ld](https://github.com/LucasFerrazSEO/structured-data-json-ld): JSON-LD templates organized by type of website and page, each a complete @graph.
+- [website-seo-geo-checklists](https://github.com/LucasFerrazSEO/website-seo-geo-checklists): 20 verifiable checklists (307 items) for building and running websites, each item linked to primary documentation.
 
 ## Contributing
 
