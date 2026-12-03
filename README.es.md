@@ -9,6 +9,8 @@ de WordPress (o en un plugin de funcionalidades, si prefieres no editar el
 tema directamente). Cubre rendimiento, SEO técnico, seguridad del inicio de
 sesión y optimización de imágenes, sin un plugin extra para cada tarea.
 
+Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
+
 ## Contenido
 
 - [Archivos](#archivos)

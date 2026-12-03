@@ -10,6 +10,8 @@ direto). Cobre otimização de performance, SEO técnico, segurança de
 login e otimização de imagem, sem depender de plugin extra para cada
 coisa.
 
+Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
+
 ## Sumário
 
 - [Arquivos](#arquivos)
