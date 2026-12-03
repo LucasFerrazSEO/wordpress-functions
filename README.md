@@ -10,6 +10,8 @@ not edit the theme directly). It covers performance, technical SEO,
 login security and image optimization, without an extra plugin for
 each task.
 
+Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
+
 ## Contents
 
 - [Files](#files)
