@@ -12,8 +12,23 @@ coisa.
 
 Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
 
+## Resumo rápido
+
+| | |
+|---|---|
+| O que é | Coleção de funções PHP para o `functions.php` de um tema WordPress |
+| Para quem é | Quem mantém um tema, tema filho ou plugin de funções no WordPress |
+| Problema que resolve | Tarefas de performance, SEO técnico, segurança de login e otimização de imagem que, de outro modo, pediriam um plugin extra para cada uma |
+| O que inclui | Funções avulsas (desativar XML-RPC, emoji e Heartbeat, limpar `<head>`, slug limpo, contagem de palavras), reCAPTCHA v3 na tela de login, versão WEBP automática das imagens enviadas |
+| Requisitos | Um tema ou tema filho WordPress, e chaves do reCAPTCHA v3 no `wp-config.php` para o arquivo de login |
+| Limitações | Funções fornecidas como estão, para adaptar ao seu projeto, sem tela de configuração nem atualização automática |
+| Licença | MIT |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Como citar | Cite this repository (`CITATION.cff`) |
+
 ## Sumário
 
+- [Resumo rápido](#resumo-rápido)
 - [Arquivos](#arquivos)
 - [Uso](#uso)
 - [Perguntas frequentes](#perguntas-frequentes)
