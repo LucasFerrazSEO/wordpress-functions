@@ -11,8 +11,23 @@ sesión y optimización de imágenes, sin un plugin extra para cada tarea.
 
 Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
 
+## De un vistazo
+
+| | |
+|---|---|
+| Qué es | Colección de funciones PHP para el `functions.php` de un tema de WordPress |
+| Para quién es | Quienes mantienen un tema, tema hijo o plugin de funcionalidades en WordPress |
+| Problema que resuelve | Tareas de rendimiento, SEO técnico, seguridad del inicio de sesión y optimización de imágenes que de otro modo pedirían un plugin extra para cada una |
+| Qué incluye | Funciones independientes (desactivar XML-RPC, emoji y Heartbeat, limpiar el `<head>`, slug limpio, conteo de palabras), reCAPTCHA v3 en la pantalla de inicio de sesión, versión WEBP automática de las imágenes subidas |
+| Requisitos | Un tema o tema hijo de WordPress, y claves de reCAPTCHA v3 en `wp-config.php` para el archivo de inicio de sesión |
+| Limitaciones | Funciones entregadas tal cual, para adaptar a tu proyecto, sin pantalla de ajustes ni actualizaciones automáticas |
+| Licencia | MIT |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Cómo citar | Cite this repository (`CITATION.cff`) |
+
 ## Contenido
 
+- [De un vistazo](#de-un-vistazo)
 - [Archivos](#archivos)
 - [Uso](#uso)
 - [Preguntas frecuentes](#preguntas-frecuentes)

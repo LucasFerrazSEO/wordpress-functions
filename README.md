@@ -12,8 +12,23 @@ each task.
 
 Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
 
+## At a glance
+
+| | |
+|---|---|
+| What it is | Collection of PHP functions for a WordPress theme's `functions.php` |
+| Who it is for | People who maintain a WordPress theme, child theme or functionality plugin |
+| Problem it solves | Performance, technical SEO, login security and image optimization tasks that would otherwise need one extra plugin each |
+| What it includes | Standalone functions (disable XML-RPC, emoji and Heartbeat, clean up `<head>`, clean slug, word count), reCAPTCHA v3 on the login screen, automatic WEBP version of uploaded images |
+| Requirements | A WordPress theme or child theme, and reCAPTCHA v3 keys in `wp-config.php` for the login file |
+| Limitations | Functions provided as is, to adapt to your project, with no settings screen or automatic updates |
+| License | MIT |
+| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| How to cite | Cite this repository (`CITATION.cff`) |
+
 ## Contents
 
+- [At a glance](#at-a-glance)
 - [Files](#files)
 - [Usage](#usage)
 - [FAQ](#faq)
