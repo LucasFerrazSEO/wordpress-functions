@@ -23,7 +23,7 @@ Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Gener
 | Requirements | A WordPress theme or child theme, and reCAPTCHA v3 keys in `wp-config.php` for the login file |
 | Limitations | Functions provided as is, to adapt to your project, with no settings screen or automatic updates |
 | License | MIT |
-| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), founder of [Lucas Ferraz SEO](https://lucasferrazseo.com), an SEO and GEO agency based in Belo Horizonte, Brazil, that serves companies across Brazil and Brazilians with a business in any country |
 | How to cite | Cite this repository (`CITATION.cff`) |
 
 ## Contents

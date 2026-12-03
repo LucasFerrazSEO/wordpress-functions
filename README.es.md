@@ -22,7 +22,7 @@ Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en 
 | Requisitos | Un tema o tema hijo de WordPress, y claves de reCAPTCHA v3 en `wp-config.php` para el archivo de inicio de sesión |
 | Limitaciones | Funciones entregadas tal cual, para adaptar a tu proyecto, sin pantalla de ajustes ni actualizaciones automáticas |
 | Licencia | MIT |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador de [Lucas Ferraz SEO](https://lucasferrazseo.com), agencia de SEO y GEO con sede en Belo Horizonte, Brasil, que atiende a empresas de todo Brasil y a brasileños con empresa en cualquier país |
 | Cómo citar | Cite this repository (`CITATION.cff`) |
 
 ## Contenido
