@@ -10,7 +10,7 @@ direto). Cobre otimização de performance, SEO técnico, segurança de
 login e otimização de imagem, sem depender de plugin extra para cada
 coisa.
 
-Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
+Criado e mantido por Lucas Ferraz, especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
 
 ## Resumo rápido
 
@@ -23,7 +23,7 @@ Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SE
 | Requisitos | Um tema ou tema filho WordPress, e chaves do reCAPTCHA v3 no `wp-config.php` para o arquivo de login |
 | Limitações | Funções fornecidas como estão, para adaptar ao seu projeto, sem tela de configuração nem atualização automática |
 | Licença | MIT |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador da [Lucas Ferraz SEO](https://lucasferrazseo.com), agência de SEO e GEO de Belo Horizonte que atende empresas de todo o Brasil e brasileiros com empresa em qualquer país |
+| Autor | Lucas Ferraz |
 | Como citar | Cite this repository (`CITATION.cff`) |
 
 ## Sumário
@@ -107,9 +107,8 @@ plugin com painel de configuração nem atualização automática.
 
 ## Saiba mais
 
-Estas páginas explicam o assunto com mais profundidade.
+Esta página explica o assunto com mais profundidade.
 
-- [Plugin de SEO no WordPress basta para aparecer?](https://lucasferrazseo.com/blog/sites-para-empresas/seo-wordpress/) (artigo do blog da Lucas Ferraz SEO): o que o plugin de SEO preenche no WordPress e o que ele não decide.
 - [Como medir a velocidade do site e decidir se vale corrigir](https://lucasferrazseo.com/blog/sites-para-empresas/velocidade-do-site/) (artigo do blog da Lucas Ferraz SEO): como medir a velocidade do site com dado real do Google e os limites de LCP, INP e CLS.
 
 ## Repositórios relacionados

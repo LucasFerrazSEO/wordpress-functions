@@ -9,7 +9,7 @@ de WordPress (o en un plugin de funcionalidades, si prefieres no editar el
 tema directamente). Cubre rendimiento, SEO técnico, seguridad del inicio de
 sesión y optimización de imágenes, sin un plugin extra para cada tarea.
 
-Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
+Creado y mantenido por Lucas Ferraz, especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
 
 ## De un vistazo
 
@@ -22,7 +22,7 @@ Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en 
 | Requisitos | Un tema o tema hijo de WordPress, y claves de reCAPTCHA v3 en `wp-config.php` para el archivo de inicio de sesión |
 | Limitaciones | Funciones entregadas tal cual, para adaptar a tu proyecto, sin pantalla de ajustes ni actualizaciones automáticas |
 | Licencia | MIT |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador de [Lucas Ferraz SEO](https://lucasferrazseo.com), agencia de SEO y GEO con sede en Belo Horizonte, Brasil, que atiende a empresas de todo Brasil y a brasileños con empresa en cualquier país |
+| Autor | Lucas Ferraz |
 | Cómo citar | Cite this repository (`CITATION.cff`) |
 
 ## Contenido
@@ -111,9 +111,8 @@ con pantalla de configuración ni actualizaciones automáticas.
 
 ## Más información
 
-Estas páginas explican el tema con más detalle. Están escritas en portugués de Brasil.
+Esta página explica el tema con más detalle. Está escrita en portugués de Brasil.
 
-- [Plugin de SEO no WordPress basta para aparecer?](https://lucasferrazseo.com/blog/sites-para-empresas/seo-wordpress/) (artículo del blog de Lucas Ferraz SEO): qué completa un plugin de SEO en WordPress y qué no decide.
 - [Como medir a velocidade do site e decidir se vale corrigir](https://lucasferrazseo.com/blog/sites-para-empresas/velocidade-do-site/) (artículo del blog de Lucas Ferraz SEO): cómo medir la velocidad del sitio con datos reales de Google y los umbrales de LCP, INP y CLS.
 
 ## Repositorios relacionados
